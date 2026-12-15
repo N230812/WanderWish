@@ -1,188 +1,311 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Dream Place Travels</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style1.css">
+<title>WanderWish</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f8fc;
+    color: #263238;
+}
+
+/* Navigation */
+.navbar {
+    background: #102b46;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h1 {
+    font-size: 28px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+
+/* Home */
+.hero {
+    min-height: 350px;
+    background: linear-gradient(
+        rgba(0,0,0,0.4),
+        rgba(0,0,0,0.4)
+    ),
+    url("https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1600")
+    center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #f4a742;
+    color: #102b46;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Destinations */
+#places {
+    padding: 55px 7%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 12px;
+    color: #102b46;
+}
+
+.section-description {
+    text-align: center;
+    margin-bottom: 35px;
+    color: #666;
+}
+
+/* TWO CARDS IN EACH ROW */
+.places-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.place-card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.12);
+}
+
+.place-card img {
+    display: block;
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card-content h3 {
+    color: #102b46;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.card-content p {
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.card-content h4 {
+    margin-bottom: 12px;
+    color: #d18a25;
+}
+
+.card-content ul {
+    list-style: none;
+    line-height: 2;
+    margin-bottom: 20px;
+}
+
+/* About and Contact */
+.about, .contact {
+    padding: 45px 10%;
+    text-align: center;
+}
+
+.about h2, .contact h2 {
+    color: #102b46;
+    margin-bottom: 18px;
+}
+
+.about p {
+    line-height: 1.8;
+}
+
+footer {
+    background: #102b46;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile layout */
+@media (max-width: 650px) {
+    .places-container {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+}
+</style>
 </head>
 
 <body>
 
-    <!-- Navigation Bar -->
-    <header>
-        <h1>Dream Places ✈️</h1>
+<header class="logo">
+    
+    
+     
+<nav class="navbar">
+    <h1>WanderWish ✈️</h1>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#places">Destinations</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+</header>
 
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#places">Destinations</a>
-            <a href="#travel">Travel Options</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
+<section class="hero" id="home">
+    <div>
+        <h2>Explore The World With WanderWish</h2>
+        <p>Discover beautiful places and make unforgettable memories!</p>
+        <a href="#places" class="btn">Explore Destinations</a>
+    </div>
+</section>
 
-    <!-- Home Section -->
-    <section class="hero" id="home">
-        <div class="hero-content">
-            <h2>Explore Your Dream Destination</h2>
-            <p>Discover beautiful places and plan your perfect journey.</p>
-            <a href="#places" class="btn">Explore Places</a>
+<section id="places">
+    <h2 class="section-title">Discover Beautiful Destinations 🌍</h2>
+    <p class="section-description">Choose your favourite destination and start your journey.</p>
+
+    <div class="places-container">
+
+        <div class="place-card">
+            <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=800" alt="Kedarnath">
+            <div class="card-content">
+                <h3>Kedarnath 🏔️</h3>
+                <p>Experience the peaceful beauty of the Himalayas and visit the famous Kedarnath Temple.</p>
+                <h4>Travel Options & Prices</h4>
+                <ul>
+                    <li>🚌 Bus: ₹1,500 - ₹3,000</li>
+                    <li>🚗 Car: ₹5,000 - ₹8,000</li>
+                    <li>🚆 Train: ₹1,000 - ₹2,500</li>
+                    <li>✈️ Flight: ₹5,000 - ₹10,000</li>
+                </ul>
+                <a href="https://uttarakhandtourism.gov.in/" class="btn" target="_blank">Explore More</a>
+            </div>
         </div>
-    </section>
 
-    <!-- Destinations -->
-    <section id="places">
-        <h2 class="heading">Popular Destinations</h2>
-
-        <div class="places-container">
-
-            <div class="place-card">
-                <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=700" alt="Kedarnath">
-                <h3>Kedarnath</h3>
-                <p>Experience the beauty of the Himalayas.</p>
-                <p class="price">Starting from ₹5,000</p>
-                <a href="#kedarnath" class="btn">View Details</a>
+        <div class="place-card">
+            <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800" alt="Goa">
+            <div class="card-content">
+                <h3>Goa 🏖️</h3>
+                <p>Enjoy golden beaches, water sports, beautiful sunsets and delicious food.</p>
+                <h4>Travel Options & Prices</h4>
+                <ul>
+                    <li>🚌 Bus: ₹800 - ₹1,500</li>
+                    <li>🚗 Car: ₹3,000 - ₹6,000</li>
+                    <li>🚆 Train: ₹500 - ₹1,500</li>
+                    <li>✈️ Flight: ₹3,000 - ₹7,000</li>
+                </ul>
+                <a href="https://goa-tourism.com/" class="btn" target="_blank">Explore More</a>
             </div>
-
-            <div class="place-card">
-                <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=700" alt="Goa">
-                <h3>Goa</h3>
-                <p>Enjoy beaches, sunsets and adventures.</p>
-                <p class="price">Starting from ₹4,000</p>
-                <a href="#goa" class="btn">View Details</a>
-            </div>
-
-            <div class="place-card">
-                <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=700" alt="Manali">
-                <h3>Manali</h3>
-                <p>Explore mountains and snowy valleys.</p>
-                <p class="price">Starting from ₹6,000</p>
-                <a href="#manali" class="btn">View Details</a>
-            </div>
-
-            <div class="place-card">
-                <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=700" alt="Maldives">
-                <h3>Maldives</h3>
-                <p>Enjoy crystal-clear water and islands.</p>
-                <p class="price">Starting from ₹25,000</p>
-                <a href="#maldives" class="btn">View Details</a>
-            </div>
-
         </div>
-    </section>
 
-    <!-- Travel Options -->
-    <section id="travel" class="travel-section">
-        <h2 class="heading">Choose Your Travel Option</h2>
-
-        <div class="travel-container">
-
-            <div class="travel-card">
-                <h3>🚌 Bus</h3>
-                <p>Budget-friendly travel option.</p>
-                <h4>₹500 - ₹2,000</h4>
+        <div class="place-card">
+            <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=800" alt="Manali">
+            <div class="card-content">
+                <h3>Manali ❄️</h3>
+                <p>Discover snowy mountains, beautiful valleys and exciting adventure activities.</p>
+                <h4>Travel Options & Prices</h4>
+                <ul>
+                    <li>🚌 Bus: ₹1,000 - ₹2,000</li>
+                    <li>🚗 Car: ₹5,000 - ₹9,000</li>
+                    <li>🚆 Train: ₹1,500 - ₹3,000</li>
+                    <li>✈️ Flight: ₹4,000 - ₹9,000</li>
+                </ul>
+                <a href="https://himachaltourism.gov.in/" class="btn" target="_blank">Explore More</a>
             </div>
-
-            <div class="travel-card">
-                <h3>🚆 Train</h3>
-                <p>Comfortable long-distance journey.</p>
-                <h4>₹800 - ₹3,000</h4>
-            </div>
-
-            <div class="travel-card">
-                <h3>🚗 Car</h3>
-                <p>Enjoy a flexible road trip.</p>
-                <h4>₹2,000 - ₹6,000</h4>
-            </div>
-
-            <div class="travel-card">
-                <h3>✈️ Flight</h3>
-                <p>Reach your destination faster.</p>
-                <h4>₹3,000 - ₹12,000</h4>
-            </div>
-
         </div>
-    </section>
 
-    <!-- Kedarnath Details -->
-    <section class="details" id="kedarnath">
-        <h2>🏔️ Kedarnath Travel Guide</h2>
-        <p><b>Location:</b> Uttarakhand, India</p>
-        <p><b>Nearest Railway Station:</b> Rishikesh</p>
-        <p><b>Nearest Airport:</b> Dehradun (Jolly Grant)</p>
-        <p><b>How to reach:</b> Travel to Gaurikund by road from Rishikesh or Dehradun, then trek approximately 16-18 km to Kedarnath.</p>
+        <div class="place-card">
+            <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=800" alt="Maldives">
+            <div class="card-content">
+                <h3>Maldives 🌴</h3>
+                <p>Relax in crystal-clear waters and enjoy beautiful tropical islands.</p>
+                <h4>Travel Options & Prices</h4>
+                <ul>
+                    <li>🚌 Bus: Not available</li>
+                    <li>🚗 Car: Not available</li>
+                    <li>🚆 Train: Not available</li>
+                    <li>✈️ Flight: ₹10,000 - ₹25,000</li>
+                </ul>
+                <a href="https://visitmaldives.com/" class="btn" target="_blank">Explore More</a>
+            </div>
+        </div>
 
-        <table>
-            <tr>
-                <th>Transport</th>
-                <th>Estimated Price</th>
-            </tr>
-            <tr><td>Bus</td><td>₹800 - ₹1,500</td></tr>
-            <tr><td>Train</td><td>₹300 - ₹1,000 to Rishikesh</td></tr>
-            <tr><td>Car/Taxi</td><td>₹4,000 - ₹7,000</td></tr>
-            <tr><td>Flight</td><td>₹3,000 - ₹8,000 to Dehradun</td></tr>
-        </table>
-        <p class="note">Note: Prices are illustrative estimates, not live fares. Kedarnath requires a trek from Gaurikund.</p>
-    </section>
+    </div>
+</section>
 
-    <!-- Goa Details -->
-    <section class="details" id="goa">
-        <h2>🏖️ Goa Travel Guide</h2>
-        <p><b>Location:</b> Goa, India</p>
-        <p><b>Nearest Airport:</b> Goa International Airport / Manohar Airport</p>
-        <p><b>How to reach:</b> You can travel by train, bus, car or flight.</p>
+<section id="about" class="about">
+    <h2>About WanderWish ❤️</h2>
+    <p>WanderWish helps you discover amazing destinations, compare travel options and plan your dream holidays.</p>
+</section>
 
-        <table>
-            <tr><th>Transport</th><th>Estimated Price</th></tr>
-            <tr><td>Bus</td><td>₹800 - ₹1,500</td></tr>
-            <tr><td>Train</td><td>₹500 - ₹1,500</td></tr>
-            <tr><td>Car</td><td>₹4,000 - ₹7,000</td></tr>
-            <tr><td>Flight</td><td>₹3,000 - ₹8,000</td></tr>
-        </table>
-        <p class="note">Prices are illustrative estimates and depend on your starting city.</p>
-    </section>
+<section id="contact" class="contact">
+    <h2>Contact Us 📩</h2>
+    <p>Email: wanderwish@example.com</p>
+</section>
 
-    <!-- Manali Details -->
-    <section class="details" id="manali">
-        <h2>🏔️ Manali Travel Guide</h2>
-        <p><b>Location:</b> Himachal Pradesh, India</p>
-        <p><b>Nearest Airport:</b> Bhuntar Airport</p>
-        <p><b>How to reach:</b> Travel by bus or car from Delhi or Chandigarh. You can also fly to Bhuntar and continue by road.</p>
-
-        <table>
-            <tr><th>Transport</th><th>Estimated Price</th></tr>
-            <tr><td>Bus</td><td>₹1,000 - ₹2,000</td></tr>
-            <tr><td>Train</td><td>₹500 - ₹1,500 to a nearby railhead</td></tr>
-            <tr><td>Car</td><td>₹5,000 - ₹8,000</td></tr>
-            <tr><td>Flight</td><td>₹3,000 - ₹8,000 to Bhuntar</td></tr>
-        </table>
-        <p class="note">Prices are illustrative estimates. Manali has no direct railway station.</p>
-    </section>
-
-    <!-- Maldives Details -->
-    <section class="details" id="maldives">
-        <h2>🌴 Maldives Travel Guide</h2>
-        <p><b>Location:</b> Maldives</p>
-        <p><b>Nearest Airport:</b> Velana International Airport</p>
-        <p><b>How to reach:</b> Take an international flight to Male. Use a speedboat or ferry to reach your island.</p>
-
-        <table>
-            <tr><th>Transport</th><th>Estimated Price</th></tr>
-            <tr><td>Flight from India</td><td>₹10,000 - ₹25,000</td></tr>
-            <tr><td>Speedboat</td><td>₹1,500 - ₹5,000</td></tr>
-            <tr><td>Ferry</td><td>₹100 - ₹500</td></tr>
-        </table>
-        <p class="note">Prices are illustrative estimates and depend on the island and travel dates.</p>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" class="contact">
-        <h2>Plan Your Dream Trip!</h2>
-        <p>Every journey begins with a dream. Let's explore the world!</p>
-        <p>Email: dreamplaces@example.com</p>
-    </section>
-
-    <footer>
-        <p>© 2026 Dream Places Travels | Explore the World 🌍</p>
-    </footer>
+<footer>
+    <p>© 2026 WanderWish | Explore. Dream. Discover.</p>
+</footer>
 
 </body>
 </html>
