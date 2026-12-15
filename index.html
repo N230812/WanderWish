@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style1.css">
+<title>WanderWish</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f8fc;
+    color: #263238;
+}
+
+/* Navigation */
+.navbar {
+    background: #102b46;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h1 {
+    font-size: 28px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+
+/* Home */
+.hero {
+    min-height: 350px;
+    background: linear-gradient(
+        rgba(0,0,0,0.4),
+        rgba(0,0,0,0.4)
+    ),
+    url("https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1600")
+    center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #f4a742;
+    color: #102b46;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Destinations */
+#places {
+    padding: 55px 7%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 12px;
+    color: #102b46;
+}
+
+.section-description {
+    text-align: center;
+    margin-bottom: 35px;
+    color: #666;
+}
+
+/* TWO CARDS IN EACH ROW */
+.places-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.place-card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.12);
+}
+
+.place-card img {
+    display: block;
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card-content h3 {
+    color: #102b46;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.card-content p {
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.card-content h4 {
+    margin-bottom: 12px;
+    color: #d18a25;
+}
+
+.card-content ul {
+    list-style: none;
+    line-height: 2;
+    margin-bottom: 20px;
+}
+
+/* About and Contact */
+.about, .contact {
+    padding: 45px 10%;
+    text-align: center;
+}
+
+.about h2, .contact h2 {
+    color: #102b46;
+    margin-bottom: 18px;
+}
+
+.about p {
+    line-height: 1.8;
+}
+
+footer {
+    background: #102b46;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile layout */
+@media (max-width: 650px) {
+    .places-container {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header class="logo">
+    
+    
+     
+<nav class="navbar">
+    <h1>WanderWish ✈️</h1>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#places">Destinations</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+</header>
+
+<section class="hero" id="home">
+    <div>
+        <h2>Explore The World With WanderWish</h2>
+        <p>Discover beautiful places and make unforgettable memories!</p>
+        <a href="#places" class="btn">Explore Destinations</a>
+    </div>
+</section>
+
+<section id="places">
+    <h2 class="section-title">Discover Beautiful Destinations 🌍</h2>
+    <p class="section-description">Choose your favourite destination and start your journey.</p>
+
+    <div class="places-container">
+
+        <div class="place-card">
+            <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=800" alt="Kedarnath">
+            <div class="card-content">
+                <h3>Kedarnath 🏔️</h3>
+                <p>Experience the peaceful beauty of the Himalayas and visit the famous Kedarnath Temple.</p>
+                <h4>Travel Options & Prices</h4>
+                <ul>
+                    <li>🚌 Bus: ₹1,500 - ₹3,000</li>
+                    <li>🚗 Car: ₹5,000 - ₹8,000</li>
+                    <li>🚆 Train: ₹1,000 - ₹2,500</li>
+                    <li>✈️ Flight: ₹5,000 - ₹10,000</li>
+                </ul>
+                <a href="https://uttarakhandtourism.gov.in/" class="btn" target="_blank">Explore More</a>
+            </div>
+        </div>
+
+        <div class="place-card">
+            <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800" alt="Goa">
+            <div class="card-content">
+                <h3>Goa 🏖️</h3>
+                <p>Enjoy golden beaches, water sports, beautiful sunsets and delicious food.</p>
+                <h4>Travel Options & Prices</h4>
+                <ul>
+                    <li>🚌 Bus: ₹800 - ₹1,500</li>
+                    <li>🚗 Car: ₹3,000 - ₹6,000</li>
+                    <li>🚆 Train: ₹500 - ₹1,500</li>
+                    <li>✈️ Flight: ₹3,000 - ₹7,000</li>
+                </ul>
+                <a href="https://goa-tourism.com/" class="btn" target="_blank">Explore More</a>
+            </div>
+        </div>
+
+        <div class="place-card">
+            <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=800" alt="Manali">
+            <div class="card-content">
+                <h3>Manali ❄️</h3>
+                <p>Discover snowy mountains, beautiful valleys and exciting adventure activities.</p>
+                <h4>Travel Options & Prices</h4>
+                <ul>
+                    <li>🚌 Bus: ₹1,000 - ₹2,000</li>
+                    <li>🚗 Car: ₹5,000 - ₹9,000</li>
+                    <li>🚆 Train: ₹1,500 - ₹3,000</li>
+                    <li>✈️ Flight: ₹4,000 - ₹9,000</li>
+                </ul>
+                <a href="https://himachaltourism.gov.in/" class="btn" target="_blank">Explore More</a>
+            </div>
+        </div>
+
+        <div class="place-card">
+            <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=800" alt="Maldives">
+            <div class="card-content">
+                <h3>Maldives 🌴</h3>
+                <p>Relax in crystal-clear waters and enjoy beautiful tropical islands.</p>
+                <h4>Travel Options & Prices</h4>
+                <ul>
+                    <li>🚌 Bus: Not available</li>
+                    <li>🚗 Car: Not available</li>
+                    <li>🚆 Train: Not available</li>
+                    <li>✈️ Flight: ₹10,000 - ₹25,000</li>
+                </ul>
+                <a href="https://visitmaldives.com/" class="btn" target="_blank">Explore More</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="about" class="about">
+    <h2>About WanderWish ❤️</h2>
+    <p>WanderWish helps you discover amazing destinations, compare travel options and plan your dream holidays.</p>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us 📩</h2>
+    <p>Email: wanderwish@example.com</p>
+</section>
+
+<footer>
+    <p>© 2026 WanderWish | Explore. Dream. Discover.</p>
+</footer>
+
+</body>
+</html>
